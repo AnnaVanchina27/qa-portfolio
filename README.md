@@ -20,7 +20,7 @@ QA-инженер (ручное тестирование веб-приложен
 ## Проекты
 
 ### 1. Микросервисы и Kafka (E2E)
-Сквозное тестирование event-driven учебного финтех-стенда: UI, `person-service`, `bank-service`, `job-service`, `reporting-service`, обмен событиями через Apache Kafka.
+Сквозное тестирование event-driven учебного микросервисного стенда: UI, `person-service`, `bank-service`, `job-service`, `reporting-service`, обмен событиями через Apache Kafka.
 
 - Запросы из UI и Postman, трассировка сообщений в UI for Apache Kafka по ключу.
 - High / Critical: после двух выплат зарплаты `bank-service` показывает баланс `170000.00`, а `reporting-service` — `85000.00`.
